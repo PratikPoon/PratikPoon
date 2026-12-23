@@ -8,13 +8,32 @@
 
 ## 👨‍💻 About me
 
+<div align="center">
+
+### ✨ Turning a final year project into a real-world solution ✨
+
+<img src="https://img.shields.io/badge/📍_Based_in-Nepal-DC143C?style=for-the-badge" alt="Based in Nepal" />
+<img src="https://img.shields.io/badge/🎓_Student-Final_Year-6A5ACD?style=for-the-badge" alt="Final year student" />
+<img src="https://img.shields.io/badge/🔨_Building-Sajilo_Stock-2E8B57?style=for-the-badge" alt="Building Sajilo Stock" />
+
+</div>
+
+| | |
+|:--|:--|
+| 🏫 **College** | Informatics College Pokhara (London Met) |
+| 💡 **Project** | Sajilo Stock, inventory and billing for small industries |
+| 🐍 **Main stack** | Python, Django, MySQL |
+| 🔄 **Approach** | Incremental development model |
+
 ```python
 class PratikPoon:
-    college = "Informatics College Pokhara (London Met)"
-    country = "Nepal"
-    year = "Final year"
-    project = "Sajilo Stock"
-    stack = ["Python", "Django", "MySQL"]
+    def __init__(self):
+        self.role = "Final year student"
+        self.location = "Nepal 🇳🇵"
+        self.stack = ["Python", "Django", "MySQL"]
+
+    def current_mission(self):
+        return "Building Sajilo Stock 📦"
 ```
 
 ## 🚀 Sajilo Stock
@@ -64,19 +83,3 @@ I also use Draw.io.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
 
 </div>
-
-
-<!--
-**PratikPoon/PratikPoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
