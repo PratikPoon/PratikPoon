@@ -25,16 +25,10 @@
 | 🐍 **Main stack** | Python, Django, MySQL |
 | 🔄 **Approach** | Incremental development model |
 
-```python
-class PratikPoon:
-    def __init__(self):
-        self.role = "Final year student"
-        self.location = "Nepal 🇳🇵"
-        self.stack = ["Python", "Django", "MySQL"]
-
-    def current_mission(self):
-        return "Building Sajilo Stock 📦"
-```
+> ### 🎯 Current mission
+> 📦 **Building Sajilo Stock**, to bring stock, sales and billing together in one web app.
+>
+> `Python` ➜ `Django` ➜ `MySQL` ➜ `Sajilo Stock` 🚀
 
 ## 🚀 Sajilo Stock
 
