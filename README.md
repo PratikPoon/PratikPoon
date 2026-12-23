@@ -30,20 +30,43 @@
 >
 > `Python` ➜ `Django` ➜ `MySQL` ➜ `Sajilo Stock` 🚀
 
-## 🚀 Sajilo Stock
+## 🚀 Featured project: Sajilo Stock
 
-An inventory management and billing system for small industries in Nepal. This is my final year project.
+<div align="center">
+
+### 📦 Inventory management and billing for small industries in Nepal
+
+<img src="https://img.shields.io/badge/Status-In_development-F59E0B?style=for-the-badge" alt="Status: in development" />
+<img src="https://img.shields.io/badge/Type-Web_app-2563EB?style=for-the-badge" alt="Type: web app" />
+<img src="https://img.shields.io/badge/Model-Incremental-7C3AED?style=for-the-badge" alt="Development model: Incremental" />
+
+</div>
+
+### ✨ Planned features
+
+| 🔐 Secure login | 📦 Inventory | 🤝 Contacts |
+|:---:|:---:|:---:|
+| Admin and staff roles | Products and categories | Suppliers and customers |
+| 🔁 **Stock flow** | 🧾 **Billing** | 📊 **Insights** |
+| Purchases and sales | Invoices | Low-stock alerts, dashboard, sales, purchase, stock and profit/loss reports |
+
+### 🔄 How it works
 
 ```mermaid
 flowchart LR
-    S[Suppliers] -->|Purchases / Stock-in| I[(Inventory)]
-    I -->|Sales / Stock-out| C[Customers]
-    I --> A[Low-stock alerts]
-    I --> D[Dashboard and reports]
-    C --> V[Invoices]
-```
+    S([🚚 Suppliers]) -->|Stock-in| I[(📦 Inventory)]
+    I -->|Stock-out| C([🛒 Customers])
+    C --> V[🧾 Invoices]
+    I --> A[🔔 Low-stock alerts]
+    I --> D[📊 Dashboard and reports]
 
-**Planned features:** admin and staff logins, product and category management, supplier and customer records, invoices, low-stock alerts, and sales, purchase, stock and profit/loss reports.
+    classDef people fill:#2563EB,stroke:#1E40AF,color:#fff
+    classDef core fill:#F59E0B,stroke:#B45309,color:#000
+    classDef output fill:#10B981,stroke:#047857,color:#000
+    class S,C people
+    class I core
+    class V,A,D output
+```
 
 ## 🛠️ Tech and tools
 
